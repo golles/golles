@@ -91,12 +91,12 @@
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#386](https://github.com/golles/ha-aquatlantis-ori/pull/386) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
-2. ℹ️ Labeled PR [#386](https://github.com/golles/ha-aquatlantis-ori/pull/386) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
-3. 💪 Opened PR [#386](https://github.com/golles/ha-aquatlantis-ori/pull/386) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
-4. 🗣 Commented on [#554](https://github.com/golles/ha-knmi/pull/554#issuecomment-7068922917) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-5. ℹ️ Labeled PR [#554](https://github.com/golles/ha-knmi/pull/554) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-6. ℹ️ Labeled issue [#543](https://github.com/golles/ha-knmi/issues/543) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+1. 💪 Opened PR [#28](https://github.com/golles/Home-Assistant-Config/pull/28) in [golles/Home-Assistant-Config](https://github.com/golles/Home-Assistant-Config)
+2. 🎉 Merged PR [#386](https://github.com/golles/ha-aquatlantis-ori/pull/386) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
+3. ℹ️ Labeled PR [#386](https://github.com/golles/ha-aquatlantis-ori/pull/386) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
+4. 💪 Opened PR [#386](https://github.com/golles/ha-aquatlantis-ori/pull/386) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
+5. 🗣 Commented on [#554](https://github.com/golles/ha-knmi/pull/554#issuecomment-7068922917) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+6. ℹ️ Labeled PR [#554](https://github.com/golles/ha-knmi/pull/554) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
 7. 🎉 Merged PR [#363](https://github.com/golles/ha-aquatlantis-ori/pull/363) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
 8. 🎉 Merged PR [#410](https://github.com/golles/ha-kamstrup_403/pull/410) in [golles/ha-kamstrup_403](https://github.com/golles/ha-kamstrup_403)
 9. 🎉 Merged PR [#322](https://github.com/golles/ha-tomtom-travel-time/pull/322) in [golles/ha-tomtom-travel-time](https://github.com/golles/ha-tomtom-travel-time)
