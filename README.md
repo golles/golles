@@ -91,16 +91,16 @@
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#376](https://github.com/golles/python-weerlive/pull/376) in [golles/python-weerlive](https://github.com/golles/python-weerlive)
-2. 🎉 Merged PR [#640](https://github.com/golles/tomtom-apis-python/pull/640) in [golles/tomtom-apis-python](https://github.com/golles/tomtom-apis-python)
-3. 🎉 Merged PR [#339](https://github.com/golles/ha-tomtom-travel-time/pull/339) in [golles/ha-tomtom-travel-time](https://github.com/golles/ha-tomtom-travel-time)
-4. 🎉 Merged PR [#402](https://github.com/golles/python-aquatlantis-ori/pull/402) in [golles/python-aquatlantis-ori](https://github.com/golles/python-aquatlantis-ori)
-5. 🎉 Merged PR [#444](https://github.com/golles/ha-kamstrup_403/pull/444) in [golles/ha-kamstrup_403](https://github.com/golles/ha-kamstrup_403)
-6. 🎉 Merged PR [#401](https://github.com/golles/ha-aquatlantis-ori/pull/401) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
-7. 🎉 Merged PR [#577](https://github.com/golles/ha-knmi/pull/577) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-8. ℹ️ Labeled PR [#640](https://github.com/golles/tomtom-apis-python/pull/640) in [golles/tomtom-apis-python](https://github.com/golles/tomtom-apis-python)
-9. 💪 Opened PR [#640](https://github.com/golles/tomtom-apis-python/pull/640) in [golles/tomtom-apis-python](https://github.com/golles/tomtom-apis-python)
-10. ℹ️ Labeled PR [#402](https://github.com/golles/python-aquatlantis-ori/pull/402) in [golles/python-aquatlantis-ori](https://github.com/golles/python-aquatlantis-ori)
+1. ℹ️ Labeled PR [#644](https://github.com/golles/tomtom-apis-python/pull/644) in [golles/tomtom-apis-python](https://github.com/golles/tomtom-apis-python)
+2. 💪 Opened PR [#644](https://github.com/golles/tomtom-apis-python/pull/644) in [golles/tomtom-apis-python](https://github.com/golles/tomtom-apis-python)
+3. 💪 Opened PR [#580](https://github.com/golles/ha-knmi/pull/580) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+4. ℹ️ Labeled PR [#580](https://github.com/golles/ha-knmi/pull/580) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+5. ℹ️ Labeled PR [#405](https://github.com/golles/ha-aquatlantis-ori/pull/405) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
+6. ℹ️ Labeled PR [#447](https://github.com/golles/ha-kamstrup_403/pull/447) in [golles/ha-kamstrup_403](https://github.com/golles/ha-kamstrup_403)
+7. ℹ️ Labeled PR [#406](https://github.com/golles/python-aquatlantis-ori/pull/406) in [golles/python-aquatlantis-ori](https://github.com/golles/python-aquatlantis-ori)
+8. 💪 Opened PR [#406](https://github.com/golles/python-aquatlantis-ori/pull/406) in [golles/python-aquatlantis-ori](https://github.com/golles/python-aquatlantis-ori)
+9. 💪 Opened PR [#405](https://github.com/golles/ha-aquatlantis-ori/pull/405) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
+10. 💪 Opened PR [#447](https://github.com/golles/ha-kamstrup_403/pull/447) in [golles/ha-kamstrup_403](https://github.com/golles/ha-kamstrup_403)
 <!--END_SECTION:activity-->
 
 [website]: https://golles.nl
