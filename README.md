@@ -91,16 +91,16 @@
 
 <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#586](https://github.com/golles/ha-knmi/issues/586#issuecomment-8118513170) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-2. ℹ️ Labeled PR [#587](https://github.com/golles/ha-knmi/pull/587) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-3. 💪 Opened PR [#587](https://github.com/golles/ha-knmi/pull/587) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-4. 🎉 Merged PR [#585](https://github.com/golles/ha-knmi/pull/585) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-5. ℹ️ Labeled PR [#585](https://github.com/golles/ha-knmi/pull/585) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-6. 💪 Opened PR [#585](https://github.com/golles/ha-knmi/pull/585) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-7. 🎉 Merged PR [#580](https://github.com/golles/ha-knmi/pull/580) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-8. ℹ️ Labeled PR [#584](https://github.com/golles/ha-knmi/pull/584) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-9. ℹ️ Unlabeled PR [#584](https://github.com/golles/ha-knmi/pull/584) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-10. ℹ️ Labeled PR [#584](https://github.com/golles/ha-knmi/pull/584) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+1. 🎉 Merged PR [#587](https://github.com/golles/ha-knmi/pull/587) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+2. 🔒 Closed issue [#586](https://github.com/golles/ha-knmi/issues/586) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+3. 🗣 Commented on [#587](https://github.com/golles/ha-knmi/pull/587#issuecomment-8234335396) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+4. 🗣 Commented on [#586](https://github.com/golles/ha-knmi/issues/586#issuecomment-8118513170) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+5. ℹ️ Labeled PR [#587](https://github.com/golles/ha-knmi/pull/587) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+6. 💪 Opened PR [#587](https://github.com/golles/ha-knmi/pull/587) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+7. 🎉 Merged PR [#585](https://github.com/golles/ha-knmi/pull/585) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+8. ℹ️ Labeled PR [#585](https://github.com/golles/ha-knmi/pull/585) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+9. 💪 Opened PR [#585](https://github.com/golles/ha-knmi/pull/585) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+10. 🎉 Merged PR [#580](https://github.com/golles/ha-knmi/pull/580) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
 <!--END_SECTION:activity-->
 
 [website]: https://golles.nl
