@@ -91,16 +91,16 @@
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#587](https://github.com/golles/ha-knmi/pull/587) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-2. 🔒 Closed issue [#586](https://github.com/golles/ha-knmi/issues/586) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-3. 🗣 Commented on [#587](https://github.com/golles/ha-knmi/pull/587#issuecomment-8234335396) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-4. 🗣 Commented on [#586](https://github.com/golles/ha-knmi/issues/586#issuecomment-8118513170) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-5. ℹ️ Labeled PR [#587](https://github.com/golles/ha-knmi/pull/587) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-6. 💪 Opened PR [#587](https://github.com/golles/ha-knmi/pull/587) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-7. 🎉 Merged PR [#585](https://github.com/golles/ha-knmi/pull/585) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-8. ℹ️ Labeled PR [#585](https://github.com/golles/ha-knmi/pull/585) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-9. 💪 Opened PR [#585](https://github.com/golles/ha-knmi/pull/585) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
-10. 🎉 Merged PR [#580](https://github.com/golles/ha-knmi/pull/580) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+1. 🎉 Merged PR [#48](https://github.com/golles/ESPHome-Config/pull/48) in [golles/ESPHome-Config](https://github.com/golles/ESPHome-Config)
+2. 🎉 Merged PR [#380](https://github.com/golles/python-weerlive/pull/380) in [golles/python-weerlive](https://github.com/golles/python-weerlive)
+3. 🎉 Merged PR [#406](https://github.com/golles/python-aquatlantis-ori/pull/406) in [golles/python-aquatlantis-ori](https://github.com/golles/python-aquatlantis-ori)
+4. 🎉 Merged PR [#447](https://github.com/golles/ha-kamstrup_403/pull/447) in [golles/ha-kamstrup_403](https://github.com/golles/ha-kamstrup_403)
+5. 🎉 Merged PR [#644](https://github.com/golles/tomtom-apis-python/pull/644) in [golles/tomtom-apis-python](https://github.com/golles/tomtom-apis-python)
+6. 🎉 Merged PR [#405](https://github.com/golles/ha-aquatlantis-ori/pull/405) in [golles/ha-aquatlantis-ori](https://github.com/golles/ha-aquatlantis-ori)
+7. 🎉 Merged PR [#587](https://github.com/golles/ha-knmi/pull/587) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+8. 🔒 Closed issue [#586](https://github.com/golles/ha-knmi/issues/586) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+9. 🗣 Commented on [#587](https://github.com/golles/ha-knmi/pull/587#issuecomment-8234335396) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
+10. 🗣 Commented on [#586](https://github.com/golles/ha-knmi/issues/586#issuecomment-8118513170) in [golles/ha-knmi](https://github.com/golles/ha-knmi)
 <!--END_SECTION:activity-->
 
 [website]: https://golles.nl
